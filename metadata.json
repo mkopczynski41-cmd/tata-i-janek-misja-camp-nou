@@ -1,0 +1,6 @@
+{
+  "name": "Tata i Janek: Misja Camp Nou",
+  "description": "Wspólne ciche treningi w domu dla Mateusza i 9-letniego Janka w piłkarskim klimacie — misje dnia z timerem, plan tygodnia, żywienie, odznaki, poziomy i postępy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
